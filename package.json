@@ -1,0 +1,47 @@
+{
+  "name": "@chinturai/one-stack",
+  "version": "1.0.2",
+  "description": "Modular backend accelerator utilities for Express.js, built for flexibility, security, and production readiness.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "bin": {
+    "one-stack": "./src/cli/index.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint .",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "express",
+    "mongoose",
+    "auth",
+    "crud",
+    "backend",
+    "boilerplate",
+    "npm-library"
+  ],
+  "author": "one-stack",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "commander": "^11.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.3",
+    "express-rate-limit": "^6.8.0",
+    "helmet": "^7.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "morgan": "^1.10.0",
+    "mongoose": "^7.6.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jest": "^30.3.0",
+    "nodemon": "^3.0.1",
+    "supertest": "^7.2.2"
+  }
+}
